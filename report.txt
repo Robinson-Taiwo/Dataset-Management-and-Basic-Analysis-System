@@ -1,0 +1,7 @@
+DATA ANALYSIS REPORT
+Total: 305.0
+Average: 61.0
+Minimum: 38.0
+Maximum: 90.0
+Unique Categories: 4
+Performance: High Performance
